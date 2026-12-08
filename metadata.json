@@ -1,0 +1,6 @@
+{
+  "name": "UniEvent Hub — ระบบบริหารจัดการกิจกรรมมหาวิทยาลัย",
+  "description": "แพลตฟอร์มกลางสำหรับบริหารจัดการกิจกรรมและเวิร์กช็อปภายในมหาวิทยาลัย ลงทะเบียน Waiting List สแกน QR Code เช็กอิน–เช็กเอาต์ ออก Certificate และวิเคราะห์ผลการจัดกิจกรรม",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
